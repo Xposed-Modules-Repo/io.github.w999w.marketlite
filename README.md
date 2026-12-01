@@ -2,19 +2,15 @@
 
 小米应用商店界面自定义模块，支持广告和推荐展示调整、首页标签管理、底栏与个人页快捷入口。仅作用于小米应用商店，不修改安装验证、设备标识或安全检查。
 
-**1.2.0 界面预览**：浅色玻璃设置页、按可见按钮数量收缩的商店底部胶囊。已知规则针对 `com.xiaomi.market` 4.131.s.00（40008780）；小米 14 Pro 的澎湃 3、澎湃 4 环境均观察到这一构建，不代表支持所有商店版本。
+**当前正式版：1.1.3（versionCode 17）**。可隐藏搜索推广词及底栏的短剧、游戏、小游戏；只保留首页和我的时，两个入口居中显示。已知规则针对 `com.xiaomi.market` 4.131.s.00（40008780）；小米 14 Pro 的澎湃 3、澎湃 4 环境均观察到这一构建，不代表支持所有商店版本。
 
 ## 实机截图
 
-下图为 1.2.0 界面预览，在小米 14 Pro（澎湃 4）实机截取，已裁掉系统状态栏。
+「短剧」「游戏」「小游戏」可以单独隐藏。只保留「首页」和「我的」时，两个按钮在底栏中央并排，保持原有大小。下图上方为调整前、下方为调整后。
 
-<p><img src="https://raw.githubusercontent.com/Xposed-Modules-Repo/io.github.w999w.marketlite/main/docs/screenshots/home.webp" width="32%" alt="模块首页：商店适配状态与 Vector 连接"> <img src="https://raw.githubusercontent.com/Xposed-Modules-Repo/io.github.w999w.marketlite/main/docs/screenshots/settings.webp" width="32%" alt="模块配置：去广告、界面、工具三个分区"></p>
+![小米应用商店底部按钮居中效果](https://raw.githubusercontent.com/Xposed-Modules-Repo/io.github.w999w.marketlite/main/docs/screenshots/center-tabs.webp)
 
-**商店底栏**：仅保留「首页」和「我的」时，按钮与外层圆角背景一同居中收缩。
-
-![实机商店底部自适应胶囊](https://raw.githubusercontent.com/Xposed-Modules-Repo/io.github.w999w.marketlite/main/docs/screenshots/bottom-bar.webp)
-
-[此前的入口隐藏对照](https://raw.githubusercontent.com/Xposed-Modules-Repo/io.github.w999w.marketlite/main/docs/screenshots/hide-tabs.webp) · [此前的按钮居中对照](https://raw.githubusercontent.com/Xposed-Modules-Repo/io.github.w999w.marketlite/main/docs/screenshots/center-tabs.webp)
+[查看隐藏三个入口的实机对照](https://raw.githubusercontent.com/Xposed-Modules-Repo/io.github.w999w.marketlite/main/docs/screenshots/hide-tabs.webp)
 
 ## 安装与使用
 
