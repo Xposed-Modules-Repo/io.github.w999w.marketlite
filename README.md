@@ -1,5 +1,7 @@
 # <img src="https://raw.githubusercontent.com/Xposed-Modules-Repo/io.github.w999w.marketlite/main/docs/branding/marketlite-icon.png" width="44" height="44" alt="街角铺图标"> 商店轻享 · MarketLite
 
+> **本项目已停止维护，仓库已归档。** 不再更新，也不再处理问题和 PR。已发布的 1.4.1 安装包仍可下载，但不会再修复问题，也不会适配新版小米应用商店。源码保留供参考，可自行 fork 继续。
+
 [![](https://img.shields.io/badge/powered_by-dsh-4D6BFE?style=flat-square&logo=deepseek&logoColor=white)](https://github.com/deepseek-ai/deepseek-harness) [![ChatGPT 辅助开发](https://img.shields.io/badge/ChatGPT-辅助开发-367968?style=flat-square)](https://chatgpt.com/) ![模块语言 Java](https://img.shields.io/badge/模块-Java-B65319?style=flat-square) ![构建脚本 PowerShell](https://img.shields.io/badge/构建脚本-PowerShell-2465AA?style=flat-square) [![GitHub 最新正式版](https://img.shields.io/badge/正式版-1.4.1-287A54?label=正式版&color=287A54&style=flat-square)](https://github.com/Xposed-Modules-Repo/io.github.w999w.marketlite/releases/tag/22-1.4.1)
 
 为小米应用商店减少广告和推荐，保留常用入口。**[下载 1.4.1 正式版 APK](https://github.com/Xposed-Modules-Repo/io.github.w999w.marketlite/releases/download/22-1.4.1/MarketLite-1.4.1.apk)** · [源码仓库](https://github.com/w999w/MarketLite) · [Xposed 模块仓库](https://github.com/Xposed-Modules-Repo/io.github.w999w.marketlite)
